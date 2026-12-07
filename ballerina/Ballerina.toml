@@ -1,13 +1,13 @@
 [package]
 org = "ballerinax"
 name = "mssql.driver"
-version = "1.7.1"
+version = "1.8.0"
 authors = ["Ballerina"]
 keywords = ["MSSQL", "SQL Server", "Vendor/Microsoft", "Area/Database", "Type/Driver"]
 repository = "https://github.com/ballerina-platform/module-ballerinax-mssql.driver"
 icon = "icon.png"
 license = ["Apache-2.0"]
-distribution = "2201.11.0"
+distribution = "2201.12.0"
 
 [platform.java21]
 graalvmCompatible = true
@@ -18,5 +18,5 @@ path = "./lib/mssql-jdbc-12.8.2.jre11.jar"
 [[platform.java21.dependency]]
 groupId = "io.ballerina.stdlib"
 artifactId = "mssql.driver-native"
-version = "1.7.1"
-path = "../native/build/libs/mssql.driver-native-1.7.1.jar"
+version = "1.8.0"
+path = "../native/build/libs/mssql.driver-native-1.8.0-SNAPSHOT.jar"
